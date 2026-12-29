@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ทั่วทิศ เที่ยวไทย</title>
+<meta name="claude:search" content="เว็บท่องเที่ยวไทยภาษาไทย เลือกเดือนแล้วดูบนแผนที่ว่าควรไปที่ไหน ค้นหาจุดหมายตามธีม อ่านบทความ และดูรูปแบบพื้นที่โฆษณา หน้าตาโทนฟ้าขาวพร้อมภาพประกอบทะเลและมือถือ เป็นบล็อกท่องเที่ยวหรือ travel guide ที่หารายได้จากโฆษณา">
+<meta name="description" content="เที่ยวไทยเดือนไหนดี ดูจุดหมายที่เหมาะกับเดือนที่คุณว่าง พร้อมแผนเที่ยวและบทความ">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Prompt:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0580ff"/><path d="M3 25c6-5 11-5 17 0s11 5 17 0A19 19 0 0 1 3 25Z" fill="#6fd3ff"/><path d="M27 8 23 22l-7-6Z" fill="#ffc21a"/><path d="m13 30 3-14 7 6Z" fill="#fff"/></svg>ทั่วทิศ</a>
+<nav id="nav" aria-label="เมนูหลัก">
+<a href="#when">เที่ยวเดือนไหนดี</a><a href="#places">จุดหมาย</a><a href="#stories">บทความ</a><a href="#faq">คำถามที่พบบ่อย</a>
+</nav>
+<a class="btn" href="#advertise">ลงโฆษณา</a>
+<button class="menu" type="button" aria-label="เปิดเมนู" aria-controls="nav" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<h1><b>เที่ยวไทยทั่วทิศ</b>เลือกที่ใช่ในเดือนที่ว่าง</h1>
+<p class="lead">บอกเดือนที่อยากไป แล้วดูว่าที่ไหนอากาศดี ทะเลสงบ หรือน้ำตกกำลังสวย พร้อมแผนเที่ยวที่เดินตามได้เลย</p>
+<form class="find" id="find" role="search"><label for="q"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM16 16l5 5"/></svg><input id="q" name="q" type="search" placeholder="กระบี่ ภูเขา น้ำตก" aria-label="ค้นหาจุดหมาย"></label><button class="btn">ค้นหา</button></form>
+<div class="stage"><img src="img/hero.svg" alt="ภาพวาดเรือหางยาวและเขาหินปูนลอยออกมาจากจอมือถือ" width="900" height="660">
+<div class="float f1"><strong>กระบี่</strong>ช่วงที่น่าไป<div class="mbar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i></div><div class="ends"><span>ม.ค.</span><span>ธ.ค.</span></div></div>
+<div class="float f2"><strong>3 วัน 2 คืน</strong><span class="nb">อ่าวนาง</span> <span class="nb">เกาะปอดะ</span> <span class="nb">และไร่เลย์</span></div>
+<div class="float lite f3"><strong>แผนวันที่ 2</strong><ul class="steps"><li>ลงเรือที่อ่าวนาง</li><li>เดินทะเลแหวก</li><li>เล่นน้ำเกาะปอดะ</li></ul></div>
+<div class="float f4"><strong>นั่งเรือหางยาว</strong>จากอ่าวนางไปไร่เลย์ ราว 15 นาที</div></div>
+</div></section>
+<div class="wrap themes" id="themes" role="group" aria-label="เลือกธีมเที่ยว"><button type="button" data-t="ทะเล" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c3-3 5-3 8 0s5 3 8 0M2 15c3-3 5-3 8 0s5 3 8 0 3-2 4-2"/></svg>ทะเล</button><button type="button" data-t="ภูเขา" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l5 8 2-3 6 8ZM7 11l2 1 2-1"/></svg>ภูเขา</button><button type="button" data-t="เมืองเก่า" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v5M9 11c0-3 3-4 3-4s3 1 3 4M7 16c0-3 2-5 2-5h6s2 2 2 5M4 21v-5h16v5Z"/></svg>เมืองเก่า</button><button type="button" data-t="น้ำตก" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v12M12 3v14M17 3v12M3 20c3-2 5-2 8 0s6 2 10 0"/></svg>น้ำตก</button><button type="button" data-t="ริมน้ำ" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18l-3 5H6ZM12 14V4l6 7h-6"/></svg>ริมน้ำ</button></div>
+<div class="wrap" style="padding-bottom:20px"><aside class="ad wide" data-slot="home-top" aria-label="โฆษณา"><span>โฆษณา</span><div>พื้นที่โฆษณา<br>970 × 250 บนจอใหญ่ และ 336 × 280 บนมือถือ</div></aside></div>
+<section class="band" id="when"><div class="wrap map"><div>
+<h2>เดือนนี้<b>ไปไหนดี</b></h2><p class="lead" style="margin-top:12px">ฝนไทยแต่ละฝั่งมาไม่พร้อมกัน แตะเดือนที่ว่างเพื่อดูว่าที่ไหนกำลังน่าไป</p>
+<div class="months" id="months" role="group" aria-label="เลือกเดือน"></div>
+<h3 id="month-name" aria-live="polite"></h3><div class="picks" id="picks" style="margin-top:10px"></div>
+</div><div class="lens" id="lens"><img src="img/map.svg" alt="แผนที่ประเทศไทยพร้อมหมุดจุดหมายที่เหมาะกับเดือนที่เลือก" width="700" height="700"></div></div></section>
+<section class="band glassy"><div class="wrap"><div class="mid"><h2><b>สามอารมณ์</b>ของการเที่ยวไทย</h2><p class="lead">ยังไม่รู้จะไปไหน เริ่มจากบรรยากาศที่อยากเจอก่อนก็ได้</p></div>
+<div class="panels"><a class="panel" href="#places" data-t="ภูเขา"><img src="img/mountain.svg" alt="" loading="lazy"><div><strong>ขึ้นดอย</strong>ลมหนาว ทะเลหมอก และไร่นาขั้นบันได</div></a><a class="panel" href="#places" data-t="ทะเล"><img src="img/sea.svg" alt="" loading="lazy"><div><strong>ลงทะเล</strong>น้ำใส เกาะหินปูน และเรือหางยาว ทั้งฝั่งอันดามันและอ่าวไทย</div></a><a class="panel" href="#places" data-t="เมืองเก่า"><img src="img/temple.svg" alt="" loading="lazy"><div><strong>เข้าเมืองเก่า</strong>เจดีย์อิฐ บ้านไม้ และตลาดเช้า</div></a></div></div></section>
+<section class="band tint" id="places"><div class="wrap"><div class="split"><div><h2>จุดหมาย<b>ทั่วไทย</b></h2><p class="lead" id="count" aria-live="polite" style="margin-top:8px"></p></div>
+<div class="arrows"><button class="btn ghost" id="clear" type="button" hidden>ดูทั้งหมด</button><button id="prev" type="button" aria-label="เลื่อนไปก่อนหน้า"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" type="button" aria-label="เลื่อนไปถัดไป"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+<div class="rail" id="rail" tabindex="0" aria-label="รายการจุดหมาย"></div></div></section>
+<section class="band tint" id="stories" style="padding-top:0"><div class="wrap"><h2>บทความ<b>พร้อมออกเดินทาง</b></h2>
+<div class="news">
+<article class="post big"><img src="img/sea.svg" alt="ภาพวาดทะเลกระบี่" loading="lazy"><div><span class="tag">แผนเที่ยว</span><h3><span class="nb">กระบี่ 3 วัน 2 คืน</span> <span class="nb">อ่าวนาง</span> <span class="nb">ทะเลแหวก</span> <span class="nb">และไร่เลย์</span></h3><p>แผนรายวันสำหรับคนไปครั้งแรก จัดลำดับให้ไม่ต้องย้อนทาง และมีแผนสำรองวันที่ฝนตก</p><a class="btn" href="krabi.html">อ่านแผนเที่ยว</a></div></article>
+<article class="post"><img src="img/mountain.svg" alt="ภาพวาดทะเลหมอก" loading="lazy"><div><span class="tag">ภาคเหนือ</span><h3><span class="nb">ดูทะเลหมอกครั้งแรก</span> <span class="nb">เตรียมตัวอย่างไร</span></h3><p>เวลาที่ควรถึงจุดชมวิว เสื้อผ้า และการขับรถขึ้นดอย</p><span class="soon">เร็ว ๆ นี้</span></div></article>
+<article class="post"><img src="img/temple.svg" alt="ภาพวาดเจดีย์อยุธยา" loading="lazy"><div><span class="tag">ไปเช้าเย็นกลับ</span><h3>อยุธยาหนึ่งวันด้วยรถไฟและจักรยาน</h3><p>เส้นทางในเกาะเมือง พร้อมช่วงเวลาที่แดดไม่แรง</p><span class="soon">เร็ว ๆ นี้</span></div></article>
+<article class="post"><img src="img/waterfall.svg" alt="ภาพวาดน้ำตก" loading="lazy"><div><span class="tag">หน้าฝน</span><h3>เที่ยวน้ำตกหน้าฝนให้ปลอดภัย</h3><p>สัญญาณน้ำป่าที่ต้องรู้ และของที่ควรติดกระเป๋า</p><span class="soon">เร็ว ๆ นี้</span></div></article>
+<div class="post ads"><aside class="ad box" data-slot="home-feed" aria-label="โฆษณา"><span>โฆษณา</span><div>พื้นที่โฆษณา<br>336 × 280</div></aside></div>
+</div></div></section>
+<section class="band sell" id="advertise"><div class="wrap"><div><h2>ลงโฆษณากับทั่วทิศ</h2><p class="lead">เข้าถึงคนที่กำลังวางแผนเที่ยว ตั้งแต่ตอนเลือกจุดหมายจนถึงตอนจองที่พัก แตะแต่ละแบบเพื่อดูตำแหน่งบนหน้าเว็บ</p>
+<div class="offer"><button type="button" data-k="banner" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v6H3ZM3 15h11M3 19h7"/></svg><span><strong>แบนเนอร์</strong>ด้านบน ในเนื้อหา และแถบข้างที่เลื่อนตามผู้อ่าน</span></button><button type="button" data-k="story" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5ZM8 8h8M8 12h8M8 16h5"/></svg><span><strong>บทความสปอนเซอร์</strong>ทีมงานเขียนให้ และติดป้าย “ได้รับการสนับสนุน” ทุกครั้ง</span></button><button type="button" data-k="book" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V6h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4ZM14 6v12"/></svg><span><strong>ลิงก์จองที่พักและทัวร์</strong>แนบในแผนเที่ยวแต่ละวัน คิดค่าตอบแทนเมื่อมีการจอง</span></button></div>
+<a class="btn" href="#contact">ขอรายละเอียด</a></div>
+<div class="mock" aria-hidden="true"><header><i></i><i></i><i></i></header><main><div class="w" data-k="banner">แบนเนอร์ด้านบน</div><img src="img/beach.svg" alt=""><div class="s" data-k="banner">แถบข้าง<br>300 × 600</div><div class="t"><i></i><i></i><i></i></div><div class="m" data-k="book">จองที่พักใกล้หาด</div><div class="m" data-k="banner">แบนเนอร์ในเนื้อหา</div><div class="m" data-k="story">บทความสปอนเซอร์</div></main></div>
+</div></section>
+<section class="band tint" id="faq"><div class="wrap faq"><div><h2>คำถามที่พบบ่อย</h2><p class="lead" style="margin-top:12px">สำหรับทั้งผู้อ่านและผู้ลงโฆษณา</p></div><div>
+<details open><summary>เว็บนี้อ่านฟรีไหม</summary><p>ฟรีทุกบทความ รายได้ของเว็บมาจากโฆษณา บทความสปอนเซอร์ และค่าตอบแทนจากลิงก์จอง</p></details>
+<details><summary>รู้ได้อย่างไรว่าบทความไหนมีผู้สนับสนุน</summary><p>บทความที่ได้รับค่าตอบแทนจะมีป้าย “ได้รับการสนับสนุน” ที่หัวบทความ ส่วนพื้นที่โฆษณาจะมีคำว่า “โฆษณา” กำกับเสมอ</p></details>
+<details><summary>เดือนที่แนะนำเชื่อได้แค่ไหน</summary><p>อ้างอิงฤดูกาลโดยทั่วไป อากาศแต่ละปีต่างกัน ควรดูพยากรณ์จากกรมอุตุนิยมวิทยาและประกาศของอุทยานก่อนเดินทาง</p></details>
+<details><summary>ลงโฆษณาต้องเริ่มอย่างไร</summary><p>ส่งแบบฟอร์มด้านล่าง ระบุรูปแบบที่สนใจและช่วงเวลา ทีมงานจะตอบกลับทางอีเมล</p></details>
+</div></div></section>
+<section class="band" id="contact"><div class="wrap contact"><div><h2><b>ติดต่อเรา</b></h2><p class="lead" style="margin-top:12px">โรงแรม ทัวร์ ร้านอาหาร หรือแบรนด์ที่อยากคุยกับคนรักการเที่ยวไทย เขียนมาได้เลย</p><img src="img/rice.svg" alt="ภาพวาดนาขั้นบันได" loading="lazy"></div>
+<form class="ask" id="ask" data-endpoint="">
+<label for="a-name">ชื่อ<input id="a-name" name="name" required autocomplete="name"></label>
+<label for="a-org">ธุรกิจหรือแบรนด์<input id="a-org" name="org" autocomplete="organization"></label>
+<label for="a-mail">อีเมล<input id="a-mail" name="email" type="email" required autocomplete="email"></label>
+<label for="a-type">เรื่องที่สนใจ<select id="a-type" name="topic"><option>แบนเนอร์</option><option>บทความสปอนเซอร์</option><option>ลิงก์จองที่พักและทัวร์</option><option>เรื่องอื่น</option></select></label>
+<label class="full" for="a-msg">รายละเอียด<textarea id="a-msg" name="message" required></textarea></label>
+<button class="btn full">ส่งข้อมูล</button><output id="ask-out" for="a-name a-mail a-msg"></output></form></div></section>
+</main>
+<footer class="foot">
+<svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V20C1180 130 900 120 640 70S180 10 0 40Z" fill="#fff"/><path d="M0 40C180 10 380 20 640 70S1180 130 1440 20" fill="none" stroke="#0580ff" stroke-width="2"/></svg>
+<div class="wrap"><div><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0580ff"/><path d="M3 25c6-5 11-5 17 0s11 5 17 0A19 19 0 0 1 3 25Z" fill="#6fd3ff"/><path d="M27 8 23 22l-7-6Z" fill="#ffc21a"/><path d="m13 30 3-14 7 6Z" fill="#fff"/></svg>ทั่วทิศ</a><p>เว็บแนะนำที่เที่ยวในไทย เลือกจากเดือนที่ไป แล้วอ่านแผนเที่ยวที่เดินตามได้จริง</p></div>
+<div><h2>เที่ยวไทย</h2><ul><li><a href="#when">เที่ยวเดือนไหนดี</a></li><li><a href="#places">จุดหมายทั้งหมด</a></li><li><a href="#stories">บทความ</a></li></ul></div>
+<div><h2>ข้อมูลเว็บ</h2><ul><li><a href="#advertise">ลงโฆษณากับเรา</a></li><li><a href="#contact">ติดต่อเรา</a></li><li><a href="#faq">นโยบายโฆษณา</a></li></ul></div></div>
+<div class="legal">© 2026 ทั่วทิศ</div></footer>
+<script src="ads.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
